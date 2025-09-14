@@ -1,0 +1,13 @@
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\bin\Debug\net8.0\Petshop.DAL.deps.json
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\bin\Debug\net8.0\Petshop.DAL.dll
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\bin\Debug\net8.0\Petshop.DAL.pdb
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.AssemblyInfo.cs
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.sourcelink.json
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.dll
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\refint\Petshop.DAL.dll
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\Petshop.DAL.pdb
+C:\Users\Lenovo\Source\Repos\PetshopLayerBasket\Petshop.DAL\obj\Debug\net8.0\ref\Petshop.DAL.dll
